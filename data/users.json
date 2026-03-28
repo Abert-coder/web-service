@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Admin User",
+    "email": "admin@kampalarooms.com",
+    "phone": "+256700000000",
+    "role": "landlord",
+    "password": "$2a$10$wUNzz3hzIf9ySBp7XDCkxOrX8xJ8HkwjAw7d.bvcKS4u.T5DgefVC",
+    "createdAt": "2026-03-25T00:00:00.000Z",
+    "verified": true
+  },
+  {
+    "id": 2,
+    "name": "Test User",
+    "email": "test@example.com",
+    "phone": "+256701234567",
+    "role": "tenant",
+    "password": "$2a$10$Fu6sCvWzWmbrFd8VS8IQEutG3M7M2nkEjC0WgTRLd1anIddEggtKq",
+    "createdAt": "2026-03-25T20:26:32.083Z",
+    "verified": false
+  },
+  {
+    "id": 3,
+    "name": "New Test User",
+    "email": "newtest@example.com",
+    "phone": "+256702345678",
+    "role": "landlord",
+    "password": "$2a$10$iw7xMk5Z38s0McYHLKrcF.3TgFYen8eoxwVKoj7qcuFmXX1Hju8xO",
+    "createdAt": "2026-03-25T20:35:50.776Z",
+    "verified": false
+  },
+  {
+    "id": 4,
+    "name": "Test User 2",
+    "email": "test2@example.com",
+    "phone": "+256701234567",
+    "role": "tenant",
+    "password": "$2a$10$ODaKQd3/6N5XXmPWuZyA0eBNe.XXbUzj.KufdEpsJQRum.tgbLAuW",
+    "createdAt": "2026-03-25T20:48:13.817Z",
+    "verified": false
+  },
+  {
+    "id": 5,
+    "name": "Debug Test",
+    "email": "debug@example.com",
+    "phone": "+256701234569",
+    "role": "tenant",
+    "password": "$2a$10$1fNV7hxGcofSYCkrLBATBe1CYT7Fs9eCxTOVjfw/dKZQw7McpS58W",
+    "createdAt": "2026-03-25T20:51:50.919Z",
+    "verified": false
+  },
+  {
+    "id": 6,
+    "name": "Test Register",
+    "email": "testregister@example.com",
+    "phone": "+256701234570",
+    "role": "tenant",
+    "password": "$2a$10$LhN.wCMCd9JjcFbRu80R2./tnY.fQg2XhK92snFYvdsuV1emnaDlG",
+    "createdAt": "2026-03-25T20:56:16.493Z",
+    "verified": false
+  },
+  {
+    "id": 7,
+    "name": "Debug Register",
+    "email": "debugregister@example.com",
+    "phone": "+256701234571",
+    "role": "tenant",
+    "password": "$2a$10$Y2FEMGYqlSXLrN.LFCOX5.B87IMG0RCmfzKpQyYI8.XMwKBsAieo2",
+    "createdAt": "2026-03-25T20:57:35.877Z",
+    "verified": false
+  },
+  {
+    "id": 8,
+    "name": "CSP Test",
+    "email": "csptest@example.com",
+    "phone": "+256701234572",
+    "role": "tenant",
+    "password": "$2a$10$Eiotj15XA5m5GqQKb1fotu0sKQXZti41e4D/J8PT3ggcJnunrNYz6",
+    "createdAt": "2026-03-25T21:05:22.355Z",
+    "verified": false
+  },
+  {
+    "id": 9,
+    "name": "CSP Disabled Test",
+    "email": "cspdisabled@example.com",
+    "phone": "+256701234573",
+    "role": "tenant",
+    "password": "$2a$10$LxnnLbjjJKSjn22Y.b.7be1pPm0.nGuKndIjnznJpd7Xzvm.p9aeq",
+    "createdAt": "2026-03-25T21:12:43.096Z",
+    "verified": false
+  },
+  {
+    "id": 10,
+    "name": "CSP Again",
+    "email": "cspagain@example.com",
+    "phone": "+256701234574",
+    "role": "tenant",
+    "password": "$2a$10$L42ZQzkc1AOktEg19kq2FuOrHeJWV8o8jaTesrfMcU1Yfieqg6.LW",
+    "createdAt": "2026-03-25T21:28:21.354Z",
+    "verified": false
+  },
+  {
+    "id": 11,
+    "name": "asdfgh trytuyj",
+    "email": "dfgh@gmail.com",
+    "phone": "+256788616109",
+    "role": "landlord",
+    "password": "$2a$10$wzLFvMPWc8NqRsByq7tfY.cVvJ6UUxYmUajiSDJJAzcyfsr7MzmOq",
+    "createdAt": "2026-03-25T21:42:24.958Z",
+    "verified": false
+  },
+  {
+    "id": 12,
+    "name": "abert rambo",
+    "email": "click@gmail.com",
+    "phone": "+256788616109",
+    "role": "landlord",
+    "password": "$2a$10$gVzYxaL4nnI70Ae6jN24vOaHZtB80bYPPwcmIoHcOy5NzrGfxg5JC",
+    "createdAt": "2026-03-25T21:43:49.355Z",
+    "verified": false
+  }
+]

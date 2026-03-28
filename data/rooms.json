@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Modern Studio in Nakasero",
+    "price": 450000,
+    "location": "Nakasero, Kampala",
+    "description": "Spacious studio apartment with modern amenities. Includes WiFi, hot water, and security. Perfect for students or professionals.",
+    "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=500&h=400",
+    "phone": "+256701234567",
+    "whatsapp": "+256701234567",
+    "amenities": ["WiFi", "Hot Water", "Security", "Parking"],
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.7375935190396!2d32.5830391!3d0.3150869!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbd8a2e4e4e4d%3A0x4e4e4e4e4e4e4e4e!2sNakasero%2C%20Kampala!5e0!3m2!1sen!2sug!4v1234567890"
+  },
+  {
+    "id": 2,
+    "title": "Cozy Apartment in Kololo",
+    "price": 650000,
+    "location": "Kololo, Kampala",
+    "description": "Beautiful furnished apartment in prime location. One bedroom, modern kitchen, comfortable living room. Great neighborhood with shops nearby.",
+    "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=500&h=400",
+    "phone": "+256702345678",
+    "whatsapp": "+256702345678",
+    "amenities": ["WiFi", "Furnished", "Kitchen", "Balcony"],
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.7375935190396!2d32.5830391!3d0.3250869!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbbbbbbbbbbbb%3A0x4e4e4e4e4e4e4e4e!2sKololo%2C%20Kampala!5e0!3m2!1sen!2sug!4v1234567890"
+  },
+  {
+    "id": 3,
+    "title": "Budget-Friendly Room in Kampala Central",
+    "price": 280000,
+    "location": "Kampala Central, Kampala",
+    "description": "Affordable single room with basic amenities. Located in central business district. Walking distance to shops and restaurants.",
+    "image": "https://images.unsplash.com/photo-1541123603104-802b7ec069e0?w=500&h=400",
+    "phone": "+256703456789",
+    "whatsapp": "+256703456789",
+    "amenities": ["Water Tank", "Security", "Central Location"],
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.7375935190396!2d32.5830391!3d0.3350869!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbcccccccccc%3A0x4e4e4e4e4e4e4e4e!2sKampala%20Central!5e0!3m2!1sen!2sug!4v1234567890"
+  },
+  {
+    "id": 4,
+    "title": "Luxury One-Bedroom in Muyenga",
+    "price": 850000,
+    "location": "Muyenga, Kampala",
+    "description": "Premium apartment with stunning views. Fully furnished with modern appliances, AC, hot water system. Secure compound with guard.",
+    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&h=400",
+    "phone": "+256704567890",
+    "whatsapp": "+256704567890",
+    "amenities": ["AC", "Furnished", "Hot Water", "Guard", "Parking"],
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.7375935190396!2d32.5830391!3d0.3450869!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbdddddddddd%3A0x4e4e4e4e4e4e4e4e!2sMuyenga%2C%20Kampala!5e0!3m2!1sen!2sug!4v1234567890"
+  },
+  {
+    "id": 5,
+    "title": "Two-Bedroom House in Bunga",
+    "price": 950000,
+    "location": "Bunga, Kampala",
+    "description": "Spacious two-bedroom house with compound. Good for families. Separate kitchen, living room, and outdoor space. Quiet neighborhood.",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=500&h=400",
+    "phone": "+256705678901",
+    "whatsapp": "+256705678901",
+    "amenities": ["Two Bedrooms", "Compound", "Kitchen", "Security"],
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.7375935190396!2d32.5830391!3d0.3550869!2m3!1f0!2f0!3f0!3m2!1s0x177dbeeeeeeeeeee%3A0x4e4e4e4e4e4e4e4e!2sBunga%2C%20Kampala!5e0!3m2!1sen!2sug!4v1234567890"
+  }
+]

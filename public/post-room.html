@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post a Room - Kampala Room Rental</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <!-- Header Navigation -->
+  <header>
+    <nav>
+      <a href="/" class="logo">Kampala Rooms</a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/listings">Browse Rooms</a></li>
+        <li><a href="/post-room">Post Room</a></li>
+        <li><a href="/login">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Form Section -->
+  <section class="container">
+    <div class="form-container">
+      <h1>🏠 Post Your Room for Rent</h1>
+      <p class="text-muted">Fill in the details below to list your room</p>
+
+      <!-- Auth Check Message -->
+      <div id="authCheckMessage" class="form-message hidden"></div>
+
+      <form id="postRoomForm" class="hidden">
+        <!-- Success/Error Messages -->
+        <div id="formMessage" class="form-message"></div>
+
+        <!-- Room Title -->
+        <div class="form-group">
+          <label for="title">Room Title *</label>
+          <input 
+            type="text" 
+            id="title" 
+            name="title" 
+            placeholder="e.g., Modern Studio in Nakasero"
+            required
+          >
+          <small class="text-small-muted">Brief, descriptive title for your room</small>
+            placeholder="e.g., 450000"
+            min="1"
+            required
+          >
+          <small class="text-small-muted">Price in Uganda Shillings per month</small>
+        </div>
+
+        <!-- Location -->
+        <div class="form-group">
+          <label for="location">Location in Kampala *</label>
+          <input 
+            type="text" 
+            id="location" 
+            name="location" 
+            placeholder="e.g., Nakasero, Kampala"
+            required
+          >
+          <small class="text-small-muted">Specific area or district in Kampala</small>
+        </div>
+
+        <!-- Description -->
+        <div class="form-group">
+          <label for="description">Description *</label>
+          <textarea 
+            id="description" 
+            name="description" 
+            placeholder="Describe your room: size, amenities, condition, etc."
+            required
+          ></textarea>
+          <small class="text-small-muted">Minimum 10 characters to help potential tenants</small>
+        </div>
+
+        <!-- Image Upload or URL -->
+        <div class="form-group">
+          <label class="text-muted label-block">Room Image *</label>
+          
+          <!-- Image Upload Tabs -->
+          <div class="tab-buttons">
+            <button type="button" class="tab-btn active" data-tab="upload">
+              📤 Upload from Device
+            </button>
+            <button type="button" class="tab-btn" data-tab="url">
+              🔗 Image URL
+            </button>
+          </div>
+
+          <!-- Upload Tab -->
+          <div id="uploadTab" class="image-tab active">
+            <label for="imageFileInput" class="image-upload-area" id="imageUploadArea">
+              <input 
+                type="file" 
+                id="imageFileInput" 
+                name="imageFile" 
+                accept="image/*"
+                class="hidden"
+              >
+              <div class="image-upload-info">
+                <div class="image-icon">📸</div>
+                <p class="image-instruction">Click to select image or drag & drop</p>
+                <small class="text-small-muted">JPG, PNG, WebP (max 5MB)</small>
+              </div>
+            </label>
+            <div id="imagePreview" class="image-preview">
+              <img id="previewImg" class="preview-img">
+              <button type="button" id="clearImageBtn" class="btn-reset" type="button">
+                Remove Image
+              </button>
+            </div>
+          </div>
+
+          <!-- URL Tab -->
+          <div id="urlTab" class="image-tab hidden">
+            <input 
+              type="url" 
+              id="imageUrl" 
+              name="image" 
+              placeholder="https://example.com/image.jpg"
+            >
+            <small class="text-small-muted">Link to a photo of your room (must be a valid image URL)</small>
+          </div>
+        </div>
+
+        <!-- Phone Number -->
+        <div class="form-group">
+          <label for="phone">Phone Number (WhatsApp) *</label>
+          <input 
+            type="tel" 
+            id="phone" 
+            name="phone" 
+            placeholder="+256701234567"
+            required
+          >
+          <small class="text-small-muted">International format preferred (e.g., +256...)</small>
+        </div>
+
+        <!-- Amenities -->
+        <div class="form-group">
+          <label for="amenities">Amenities (comma-separated)</label>
+          <input 
+            type="text" 
+            id="amenities" 
+            name="amenities" 
+            placeholder="WiFi, Hot Water, Security, Kitchen, AC"
+          >
+          <small class="text-small-muted">List amenities separated by commas</small>
+        </div>
+
+        <!-- Buttons -->
+        <div class="form-buttons">
+          <button type="submit" class="btn-submit">
+            📤 Post Room
+          </button>
+          <button type="reset" class="btn-reset">
+            Clear Form
+          </button>
+        </div>
+      </form>
+
+      <!-- Info Box -->
+      <div class="info-box">
+        <h4 class="info-title">💡 Tips for a Great Listing:</h4>
+        <ul class="info-list">
+          <li>Use a clear, descriptive title that highlights the room's best features</li>
+          <li>Include a high-quality photo of your room</li>
+          <li>Mention all amenities and facilities included</li>
+          <li>Be honest about the condition and location</li>
+          <li>List a valid WhatsApp number for quick inquiries</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Kampala Room Rental Platform. All rights reserved.</p>
+  </footer>
+
+  <script src="/script.js"></script>
+  <script src="/post-room.js"></script>
+
+</body>
+</html>

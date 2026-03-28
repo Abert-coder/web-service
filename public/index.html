@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GETRoom Rental - Find Your Perfect Room</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <!-- Header Navigation -->
+  <header>
+    <nav>
+      <a href="/" class="logo">Kabale Rooms</a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/listings">Browse Rooms</a></li>
+        <li><a href="/post-room">Post Room</a></li>
+        <li><a href="/login">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section with Search -->
+  <section class="hero">
+    <div class="container">
+      <h1>Find Your Perfect Room in Kabale</h1>
+      <p>Discover affordable, comfortable rooms in the best locations across Kabale</p>
+
+      <!-- Search Box -->
+      <form class="search-box" id="searchForm">
+        <input 
+          type="text" 
+          class="search-input" 
+          id="locationInput" 
+          placeholder="Search by location..."
+        >
+        <input 
+          type="number" 
+          class="search-input" 
+          id="minPrice" 
+          placeholder="Min Price (UGX)"
+          min="0"
+        >
+        <input 
+          type="number" 
+          class="search-input" 
+          id="maxPrice" 
+          placeholder="Max Price (UGX)"
+          min="0"
+        >
+        <button type="submit" class="btn-search">Search</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Featured Rooms Section -->
+  <section class="container">
+    <h2>Featured Rooms</h2>
+    <div id="featuredRooms" class="rooms-grid"></div>
+  </section>
+
+  <!-- Featured Locations Section -->
+  <section class="container">
+    <h2>Popular Locations in Kampala</h2>
+    <div class="locations-grid">
+      <div class="location-card">
+        <h3>📍 Nakasero</h3>
+        <p>Modern apartments with great amenities</p>
+        <a class="link-primary" href="/listings?location=Nakasero">View Rooms →</a>
+      </div>
+      <div class="location-card">
+        <h3>📍 Kololo</h3>
+        <p>Upscale residential area</p>
+        <a class="link-primary" href="/listings?location=Kololo">View Rooms →</a>
+      </div>
+      <div class="location-card">
+        <h3>📍 Kampala Central</h3>
+        <p>Budget-friendly central location</p>
+        <a class="link-primary" href="/listings?location=Kampala+Central">View Rooms →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Have a Room to Rent?</h2>
+      <p>List your room and reach thousands of potential tenants</p>
+      <a href="/post-room" class="btn-post btn-post-secondary">Post Your Room Now</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Kampala Room Rental Platform. All rights reserved.</p>
+    <p>Making room rental easy and accessible for everyone in Kampala</p>
+  </footer>
+
+  <script src="/script.js"></script>
+  <script src="/home.js"></script>
+</body>
+</html>

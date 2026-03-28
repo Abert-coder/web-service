@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browse Rooms - Kampala Room Rental</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <!-- Header Navigation -->
+  <header>
+    <nav>
+      <a href="/" class="logo">Kampala Rooms</a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/listings">Browse Rooms</a></li>
+        <li><a href="/post-room">Post Room</a></li>
+        <li><a href="/login">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="container info-box">
+    <p>✅ Trust highlight: Only platform-approved listings are displayed. If you spot a suspicious post, use the report button on the room card.</p>
+  </section>
+
+  <!-- Search and Filter Section -->
+  <section class="listings-hero">
+    <div class="container">
+      <h1>Browse All Rooms</h1>
+      <form class="search-box" id="filterForm">
+        <input 
+          type="text" 
+          class="search-input" 
+          id="locationInput" 
+          placeholder="Search by location..."
+        >
+        <input 
+          type="number" 
+          class="search-input" 
+          id="minPrice" 
+          placeholder="Min Price (UGX)"
+          min="0"
+        >
+        <input 
+          type="number" 
+          class="search-input" 
+          id="maxPrice" 
+          placeholder="Max Price (UGX)"
+          min="0"
+        >
+        <button type="submit" class="btn-search">Filter</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Rooms Listing -->
+  <section class="container">
+    <div id="roomsList" class="rooms-grid"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Kampala Room Rental Platform. All rights reserved.</p>
+  </footer>
+
+  <script src="/script.js"></script>
+  <script src="/listings.js"></script>
+</body>
+</html>

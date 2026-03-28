@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Kampala Room Rental</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <!-- Header Navigation -->
+  <header>
+    <nav>
+      <a href="/" class="logo">Kampala Rooms</a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/listings">Browse Rooms</a></li>
+        <li><a href="/post-room">Post Room</a></li>
+        <li><a href="/login">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Login/Register Section -->
+  <section class="container">
+    <div class="form-container form-container-narrow">
+      <h1 id="formTitle">🔐 Login to Your Account</h1>
+      <p class="text-muted center-text">
+        Access your account to post rooms and manage your listings
+      </p>
+
+      <!-- Tab Switcher -->
+      <div class="tab-container">
+        <button type="button" class="tab-btn active" data-tab="login">
+          Login
+        </button>
+        <button type="button" class="tab-btn" data-tab="register">
+          Register
+        </button>
+      </div>
+
+      <!-- Success/Error Messages -->
+      <div id="authMessage" class="form-message"></div>
+
+      <!-- Login Form -->
+      <form id="loginForm" class="auth-form active">
+        <div class="form-group">
+          <label for="loginEmail">Email Address *</label>
+          <input
+            type="email"
+            id="loginEmail"
+            name="email"
+            placeholder="your@email.com"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="loginPassword">Password *</label>
+          <input
+            type="password"
+            id="loginPassword"
+            name="password"
+            placeholder="Enter your password"
+            required
+          >
+        </div>
+
+        <div class="form-buttons">
+          <button type="submit" class="btn-submit">
+            🔐 Login
+          </button>
+        </div>
+      </form>
+
+      <!-- Register Form -->
+      <form id="registerForm" class="auth-form hidden" novalidate>
+        <div class="form-group">
+          <label for="registerName">Full Name *</label>
+          <input
+            type="text"
+            id="registerName"
+            name="name"
+            placeholder="John Doe"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="registerEmail">Email Address *</label>
+          <input
+            type="email"
+            id="registerEmail"
+            name="email"
+            placeholder="your@email.com"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="registerPhone">Phone Number *</label>
+          <input
+            type="tel"
+            id="registerPhone"
+            name="phone"
+            placeholder="+256701234567"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="registerRole">I am a *</label>
+          <select id="registerRole" name="role" required>
+            <option value="">Select your role</option>
+            <option value="landlord">🏠 Landlord (I want to rent out rooms)</option>
+            <option value="tenant">🏡 Tenant (I want to find rooms)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="registerPassword">Password *</label>
+          <input
+            type="password"
+            id="registerPassword"
+            name="password"
+            placeholder="Create a strong password"
+            required
+          >
+          <small class="text-small-muted">Minimum 6 characters</small>
+        </div>
+
+        <div class="form-group">
+          <label for="registerConfirmPassword">Confirm Password *</label>
+          <input
+            type="password"
+            id="registerConfirmPassword"
+            name="confirmPassword"
+            placeholder="Confirm your password"
+            required
+          >
+        </div>
+
+        <div class="form-buttons">
+          <button type="submit" class="btn-submit">
+            📝 Register
+          </button>
+        </div>
+      </form>
+
+      <!-- Info Box -->
+      <div class="info-box">
+        <h4 class="info-title">💡 Why Create an Account?</h4>
+        <ul class="info-list">
+          <li><strong>Landlords:</strong> Post and manage your room listings</li>
+          <li><strong>Tenants:</strong> Save favorite rooms and contact landlords easily</li>
+          <li><strong>Security:</strong> Verified accounts for better trust</li>
+          <li><strong>Communication:</strong> Direct messaging with verified users</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Kampala Room Rental Platform. All rights reserved.</p>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
